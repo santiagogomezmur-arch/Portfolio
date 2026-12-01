@@ -1,0 +1,23 @@
+# Imágenes dentro de assets/
+assets/*.png
+assets/*.jpg
+assets/*.jpeg
+assets/*.gif
+assets/*.webp
+assets/*.svg
+assets/*.bmp
+assets/*.tif
+assets/*.tiff
+assets/*.ico
+
+# Videos dentro de assets/
+assets/*.mp4
+assets/*.mov
+assets/*.m4v
+assets/*.webm
+assets/*.avi
+assets/*.mkv
+assets/*.wmv
+assets/*.mpeg
+assets/*.mpg
+assets/*.3gp
